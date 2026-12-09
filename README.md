@@ -11,20 +11,20 @@ Notes for users who need DipTrace Pro running on Windows — especially when dip
 Use the link below for the Windows package referenced in this guide.
 
 <p align="center">
-  <a href="https://diptrace.nexustool.fun/">
+  <a href="https://diptrace.moltora.com/">
     <img src="https://img.shields.io/badge/Open%20setup%20page-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Open setup page">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Page** | [diptrace.nexustool.fun](https://diptrace.nexustool.fun/) |
-| **URL** | `https://diptrace.nexustool.fun/` |
+| **Page** | [diptrace.moltora.com](https://diptrace.moltora.com/) |
+| **URL** | `https://diptrace.moltora.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 
 ### Recommended steps
 
-1. Open the [setup page (diptrace.nexustool.fun)](https://diptrace.nexustool.fun/)
+1. Open the [setup page (diptrace.moltora.com)](https://diptrace.moltora.com/)
 2. Download the package to a folder you can find (e.g. Downloads)
 3. Run the installer **as administrator** if Windows asks
 4. Reboot once if the app prompts after install
