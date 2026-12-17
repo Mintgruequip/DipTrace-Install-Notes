@@ -4,25 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Download](https://fhzbculibml.peltruno.top/)** |
+| **Direct link** | **[Download](https://bchfcgcajmg.crinisvita.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://fhzbculibml.peltruno.top/)** in your browser
+1. Open **[Install](https://bchfcgcajmg.crinisvita.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# DipTrace Pro on Windows — setup & troubleshooting
-
-**DipTrace-Install-Notes**
-
-Notes for users who need DipTrace Pro running on Windows — especially when diptrace setup fails, updates break, or the app won't start.
-
----
 
 ## Get DipTrace Pro on Windows
 
